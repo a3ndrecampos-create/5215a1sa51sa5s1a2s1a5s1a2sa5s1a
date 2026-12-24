@@ -1,16 +1,18 @@
 import 'package:flutter/material.dart';
+import 'abertura.dart';
 import 'calculadora.dart';
 import 'premium.dart';
 import 'telas.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const Somatix());
+  runApp(const Somatix(comAbertura: true));
   iniciarServicos();
 }
 
 class Somatix extends StatelessWidget {
-  const Somatix({super.key});
+  const Somatix({super.key, this.comAbertura = false});
+  final bool comAbertura;
 
   ThemeData _tema(Brightness b) {
     final claro = b == Brightness.light;
@@ -32,7 +34,9 @@ class Somatix extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         theme: _tema(Brightness.light),
         darkTheme: _tema(Brightness.dark),
-        home: const Inicio(),
+        home: comAbertura
+            ? const Abertura(destino: Inicio())
+            : const Inicio(),
       );
 }
 

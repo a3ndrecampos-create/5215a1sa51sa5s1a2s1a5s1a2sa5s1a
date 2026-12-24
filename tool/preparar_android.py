@@ -37,6 +37,6 @@ shutil.copytree('recursos', res, dirs_exist_ok=True)
 for pasta in ('drawable', 'drawable-v21'):
     (res / pasta / 'launch_background.xml').write_text(
         '<layer-list xmlns:android="http://schemas.android.com/apk/res/android">'
-        '<item><color android:color="#3B4CCA"/></item>'
+        '<item><color android:color="#101433"/></item>'
         '<item><bitmap android:gravity="center" android:src="@mipmap/ic_launcher"/></item>'
         '</layer-list>')
