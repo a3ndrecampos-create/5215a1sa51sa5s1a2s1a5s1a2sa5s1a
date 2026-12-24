@@ -80,7 +80,7 @@ Future<void> abrirPremium(BuildContext context) async {
                       purchaseParam: PurchaseParam(productDetails: plano!)),
               child: Text(plano == null
                   ? 'Plano indisponível no momento'
-                  : 'Assinar por ${plano!.price} por ano'),
+                  : 'Assinar por ${plano.price} por ano'),
             ),
           TextButton(
             onPressed: () async {

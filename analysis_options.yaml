@@ -1,0 +1,4 @@
+# Sem include: o projeto não usa o pacote flutter_lints.
+analyzer:
+  exclude:
+    - build/**
